@@ -104,10 +104,17 @@ For more details, see:
 
 ## 📸 Screenshots
 
-![Home](screenshots/home.png)
-![Crush](screenshots/crush.png)
-![Profile](screenshots/profile.png)
-![Onboarding](screenshots/onboarding.png)
+<p align="center">
+  <img src="screenshots/home.png" width="250"/>
+  <img src="screenshots/crush.png" width="250"/>
+  <img src="screenshots/profile.png" width="250"/>
+</p>
+
+<p align="center">
+  <img src="screenshots/story_image.png" width="250"/>
+  <img src="screenshots/onboarding_1.png" width="250"/>
+  <img src="screenshots/onboarding_2.png" width="250"/>
+</p>
 
 ---
 
