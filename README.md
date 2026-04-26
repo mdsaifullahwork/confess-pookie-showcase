@@ -105,15 +105,15 @@ For more details, see:
 ## 📸 Screenshots
 
 <p align="center">
-  <img src="screenshots/home.png" width="250"/>
-  <img src="screenshots/crush.png" width="250"/>
-  <img src="screenshots/profile.png" width="250"/>
+  <img src="screenshots/home.PNG" width="250" alt="Home" />
+  <img src="screenshots/crush.png" width="250" alt="Crush" />
+  <img src="screenshots/profile.png" width="250" alt="Profile" />
 </p>
 
 <p align="center">
-  <img src="screenshots/story_image.png" width="250"/>
-  <img src="screenshots/onboarding_1.png" width="250"/>
-  <img src="screenshots/onboarding_2.png" width="250"/>
+  <img src="screenshots/story_image.PNG" width="250" alt="Story" />
+  <img src="screenshots/onboarding_1.PNG" width="250" alt="Onboarding" />
+  <img src="screenshots/onboarding_2.PNG" width="250" alt="Onboarding" />
 </p>
 
 ---
